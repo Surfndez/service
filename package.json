@@ -28,7 +28,7 @@
     "cookie-parser": "^1.4.3",
     "cors": "^2.8.4",
     "debug": "~2.6.9",
-    "express": "^4.16.4",
+    "express": "^4.22.1",
     "express-init": "^1.1.1",
     "express-rate-limit": "^2.11.0",
     "extend": "^3.0.2",
